@@ -16,5 +16,10 @@ namespace :thermite do
     task :solid_cable do
       Rails::Command.invoke :generate, ["thermite:install:solid_cable"]
     end
+
+    desc "Install Rack configuration"
+    task :rack do
+      Rails::Command.invoke :generate, ["thermite:install:rack"]
+    end
   end
 end
